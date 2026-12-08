@@ -31,12 +31,12 @@
 		<dc:title id="title">Indian Fairy Tales</dc:title>
 		<meta property="file-as" refines="#title">Indian Fairy Tales</meta>
 		<dc:subject id="subject-1">Fairy tales</dc:subject>
-		<dc:subject id="subject-2">Fairy tales--India</dc:subject>
-		<dc:subject id="subject-3">Folklore--India</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85046925</meta>
+		<dc:subject id="subject-2">Fairy tales--India</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008120159</meta>
+		<dc:subject id="subject-3">Folklore--India</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85050122</meta>
 		<meta property="schema:genre">Children’s</meta>
